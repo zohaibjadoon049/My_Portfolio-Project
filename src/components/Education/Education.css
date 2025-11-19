@@ -1,0 +1,36 @@
+/* ========== EDUCATION SECTION STYLES ========== */
+
+/* Rotation animation (one full circle) */
+@keyframes rotateOnce {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Class that triggers the one-time rotation */
+.rotate-once {
+  animation: rotateOnce 1s ease-in-out forwards;
+}
+
+/* Optional hover glow effect (matches theme) */
+.education-card {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 255, 238, 0.3);
+  border-radius: 1rem;
+  box-shadow: 0 0 20px #00ffee;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.education-card:hover {
+  box-shadow: 0 0 40px #00ffee;
+}
+
+/* Optional icon glow */
+.education-icon {
+  color: #00ffee;
+  text-shadow: 0 0 15px #00ffee;
+}

@@ -1,0 +1,33 @@
+
+@keyframes moveLeft {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
+
+/* Right card moves right */
+@keyframes moveRight {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+  100% { transform: translateX(0); }
+}
+
+/* Middle card moves up and down */
+@keyframes moveUpDown {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* Apply animations */
+.left-card:hover {
+  animation: moveLeft 0.6s ease-in-out forwards;
+}
+
+.right-card:hover {
+  animation: moveRight 0.6s ease-in-out forwards;
+}
+
+.middle-card:hover {
+  animation: moveUpDown 0.6s ease-in-out forwards;
+}

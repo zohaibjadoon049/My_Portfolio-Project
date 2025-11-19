@@ -1,0 +1,74 @@
+/*  Home section background (same as Education section) */
+#home {
+  background: linear-gradient(135deg, #020617, #001a1a);
+  color: white;
+}
+
+/*  Typing Text Animation */
+.text-animation {
+  font-size: 3.4rem;
+  font-weight: 600;
+  min-width: 280px;
+  color: white;
+}
+
+.text-animation span {
+  position: relative;
+}
+
+/* Animated text */
+.text-animation span::before {
+  content: "Web Developer";
+  color: #00ffee;
+  animation: words 20s infinite;
+}
+
+/* Typing cursor and erasing mask */
+.text-animation span::after {
+  content: "";
+  position: absolute;
+  width: calc(100% + 8px);
+  height: 100%;
+  /*  matches gradient background for smooth erase */
+  background: linear-gradient(135deg, #020617, #001a1a);
+  border-left: 3px solid #00ffee;
+  right: -8px;
+  bottom: 0;
+  animation: cursor 0.6s infinite, typing 20s steps(20) infinite;
+}
+
+/* Cursor blink */
+@keyframes cursor {
+  to {
+    border-left-color: transparent;
+  }
+}
+
+/* Changing words */
+@keyframes words {
+  0%, 20% {
+    content: "Frontend Designer";
+  }
+  21%, 40% {
+    content: "Web Designer";
+  }
+  41%, 60% {
+    content: "UI / UX Designer";
+  }
+  61%, 80% {
+    content: "Web Developer";
+  }
+  81%, 100% {
+    content: "Software Tester";
+  }
+}
+
+/* Typing + Erasing Effect */
+@keyframes typing {
+  10%, 15%, 30%, 35%, 50%, 55%, 70%, 75%, 90%, 95% {
+    width: 0;
+  }
+  5%, 20%, 25%, 40%, 45%, 60%, 65%, 80%, 85% {
+    width: calc(100% + 8px);
+  }
+}
